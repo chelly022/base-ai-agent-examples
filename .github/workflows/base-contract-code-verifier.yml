@@ -1,0 +1,39 @@
+name: Base contract verifier tests
+
+on:
+  pull_request:
+    paths:
+      - "examples/base-contract-code-verifier/**"
+      - ".github/workflows/base-contract-code-verifier.yml"
+  push:
+    branches:
+      - main
+      - "feat/base-contract-code-verifier"
+    paths:
+      - "examples/base-contract-code-verifier/**"
+      - ".github/workflows/base-contract-code-verifier.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test contract bytecode verifier
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: examples/base-contract-code-verifier
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: examples/base-contract-code-verifier/package-lock.json
+      - name: Install dependencies
+        run: npm install
+      - name: Run unit tests
+        run: npm test
