@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { keccak256, toBytes } from "viem";
+import { keccak256 } from "viem";
 import { inspectRuntimeCode } from "./verify-code.mjs";
 
 const bytecode = "0x6000600055";
