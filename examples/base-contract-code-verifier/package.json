@@ -1,0 +1,13 @@
+{
+  "name": "base-contract-code-verifier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.38.5"
+  }
+}
