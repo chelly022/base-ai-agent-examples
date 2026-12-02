@@ -1,0 +1,10 @@
+{
+  "name": "base-transaction-calldata-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Decode common ERC-20 transaction calldata without sending a transaction.",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "viem": "^2.0.0" }
+}
