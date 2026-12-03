@@ -1,0 +1,10 @@
+{
+  "name": "base-eip1559-fee-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read current EIP-1559 fee data from Base Mainnet or Base Sepolia.",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "viem": "^2.0.0" }
+}
