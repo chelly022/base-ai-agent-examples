@@ -1,0 +1,10 @@
+{
+  "name": "base-l1-data-fee-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read the OP Stack L1 data fee for serialized transactions on Base.",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "viem": "^2.0.0" }
+}
