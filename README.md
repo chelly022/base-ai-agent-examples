@@ -14,5 +14,6 @@ Open-source AI agent examples and templates for developers building on Base.
 - [Base transaction calldata inspector](examples/base-transaction-calldata-inspector/README.md) — decode common ERC-20 calls locally without signing or broadcasting.
 - [Base EIP-1559 fee inspector](examples/base-eip1559-fee-inspector/README.md) — read latest Base block and fee suggestions with RPC chain validation.
 - [Base L1 data fee inspector](examples/base-l1-data-fee-inspector/README.md) — query the OP Stack Gas Price Oracle for the L1 data fee of serialized transaction bytes.
+- [Base storage slot inspector](examples/base-storage-slot-inspector/README.md) — read raw contract storage slots on Base with RPC chain validation.
 
 All examples are read-only and document their setup and security limitations.
