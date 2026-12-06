@@ -1,0 +1,10 @@
+{
+  "name": "base-transaction-nonce-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare latest and pending account nonces on Base Mainnet or Base Sepolia.",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "viem": "^2.0.0" }
+}
