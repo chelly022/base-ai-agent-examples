@@ -1,0 +1,10 @@
+{
+  "name": "base-erc1155-balance-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read ERC-1155 balances and metadata URIs on Base.",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "viem": "^2.0.0" }
+}
