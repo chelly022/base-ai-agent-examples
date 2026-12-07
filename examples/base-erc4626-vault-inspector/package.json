@@ -1,0 +1,10 @@
+{
+  "name": "base-erc4626-vault-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read ERC-4626 vault metrics and previews on Base Mainnet and Base Sepolia.",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "viem": "^2.0.0" }
+}
