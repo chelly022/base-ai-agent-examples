@@ -17,5 +17,6 @@ Open-source AI agent examples and templates for developers building on Base.
 - [Base storage slot inspector](examples/base-storage-slot-inspector/README.md) — read raw contract storage slots on Base with RPC chain validation.
 - [Base ERC-1155 balance inspector](examples/base-erc1155-balance-inspector/README.md) — read multi-token balances and metadata URIs with RPC chain validation.
 - [Base transaction nonce inspector](examples/base-transaction-nonce-inspector/README.md) — compare confirmed and pending account nonces with RPC chain validation.
+- [Base ERC-4626 vault inspector](examples/base-erc4626-vault-inspector/README.md) — read vault assets, share supply, conversion rates, and optional deposit previews.
 
 All examples are read-only and document their setup and security limitations.
