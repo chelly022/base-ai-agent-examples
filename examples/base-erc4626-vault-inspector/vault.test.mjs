@@ -33,9 +33,9 @@ test("reads vault accounting and conversion values on Base Mainnet", async () =>
   assert.equal(result.asset, asset);
   assert.equal(result.totalAssets, "1250");
   assert.equal(result.totalSupply, "1");
-  assert.equal(result.assetsPerShare, "0.00000000000125");
-  assert.equal(result.sharesPerAsset, "0.0000000000000008");
-  assert.equal(client.calls.length, 6);
+  assert.equal(result.assetsPerShare, "1.25");
+  assert.equal(result.sharesPerAsset, "0.8");
+  assert.equal(client.calls.length, 7);
 });
 
 test("previews a deposit using the underlying asset decimals", async () => {
