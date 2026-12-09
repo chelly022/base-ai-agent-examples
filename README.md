@@ -16,6 +16,8 @@ Open-source AI agent examples and templates for developers building on Base.
 - [Base L1 data fee inspector](examples/base-l1-data-fee-inspector/README.md) — query the OP Stack Gas Price Oracle for the L1 data fee of serialized transaction bytes.
 - [Base storage slot inspector](examples/base-storage-slot-inspector/README.md) — read raw contract storage slots on Base with RPC chain validation.
 - [Base ERC-1155 balance inspector](examples/base-erc1155-balance-inspector/README.md) — read multi-token balances and metadata URIs with RPC chain validation.
-- [Base transaction nonce inspector](examples/base-transaction-nonce-inspector/README.md) — compare confirmed and pending account nonces with RPC chain validation.\n- [Base ERC-20 supply and metadata inspector](examples/base-erc20-supply-metadata-inspector/README.md) — read token name, symbol, decimals, and total supply with RPC chain validation.
+- [Base transaction nonce inspector](examples/base-transaction-nonce-inspector/README.md) — compare confirmed and pending account nonces with RPC chain validation.
+- [Base ERC-20 supply and metadata inspector](examples/base-erc20-supply-metadata-inspector/README.md) — read token name, symbol, decimals, and total supply with RPC chain validation.
+- [Base block inspector](examples/base-block-inspector/README.md) — inspect a selected Base block's hashes, timestamp, transaction count, gas usage, and base fee.
 
 All examples are read-only and document their setup and security limitations.
