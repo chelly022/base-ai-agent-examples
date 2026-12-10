@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { keccak256 } from "viem";
 import { calculateCreate2Address } from "./create2.mjs";
 
 const [deployer, salt, initCode] = process.argv.slice(2);
@@ -13,7 +14,7 @@ if (!deployer || !salt || initCode === undefined) {
       method: "CREATE2",
       deployer,
       salt,
-      initCodeHash: (await import("viem")).keccak256(initCode),
+      initCodeHash: keccak256(initCode),
       predictedAddress: address,
       requiresRpc: false,
       readOnly: true
