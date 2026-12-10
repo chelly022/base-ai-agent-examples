@@ -19,5 +19,6 @@ Open-source AI agent examples and templates for developers building on Base.
 - [Base transaction nonce inspector](examples/base-transaction-nonce-inspector/README.md) — compare confirmed and pending account nonces with RPC chain validation.
 - [Base ERC-20 supply and metadata inspector](examples/base-erc20-supply-metadata-inspector/README.md) — read token name, symbol, decimals, and total supply with RPC chain validation.
 - [Base block inspector](examples/base-block-inspector/README.md) — inspect a selected Base block's hashes, timestamp, transaction count, gas usage, and base fee.
+- [Base CREATE2 address calculator](examples/base-create2-address-calculator/README.md) — predict deterministic contract addresses from a deployer, salt, and exact init code without an RPC connection.
 
 All examples are read-only and document their setup and security limitations.
