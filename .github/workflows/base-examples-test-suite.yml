@@ -1,0 +1,71 @@
+name: Base examples test suite
+
+on:
+  pull_request:
+    paths:
+      - "examples/**"
+      - ".github/workflows/base-examples-test-suite.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "examples/**"
+      - ".github/workflows/base-examples-test-suite.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test example packages
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies and run available tests
+        shell: bash
+        run: |
+          set -uo pipefail
+          failed=0
+          tested=0
+
+          while IFS= read -r -d '' package_file; do
+            if ! node -e 'const fs = require("node:fs"); const pkg = JSON.parse(fs.readFileSync(process.argv[1], "utf8")); process.exit(pkg.scripts && pkg.scripts.test ? 0 : 1)' "$package_file"; then
+              continue
+            fi
+
+            example_dir="$(dirname "$package_file")"
+            echo "::group::Testing $example_dir"
+            tested=$((tested + 1))
+
+            if (
+              cd "$example_dir" &&
+              npm install --no-package-lock --no-audit --no-fund &&
+              npm test
+            ); then
+              echo "PASS: $example_dir"
+            else
+              echo "::error::Tests failed in $example_dir"
+              failed=1
+            fi
+
+            echo "::endgroup::"
+          done < <(find examples -name package.json -print0 | sort -z)
+
+          if [ "$tested" -eq 0 ]; then
+            echo "::error::No example packages with a test script were found"
+            exit 1
+          fi
+
+          if [ "$failed" -ne 0 ]; then
+            exit 1
+          fi
+
+          echo "Successfully tested $tested example package(s)."
