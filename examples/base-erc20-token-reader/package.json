@@ -1,0 +1,13 @@
+{
+  "name": "base-erc20-token-reader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "read": "node read-balance.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.38.5"
+  }
+}
