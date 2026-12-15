@@ -1,0 +1,8 @@
+{
+  "name": "base-multicall-read-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "inspect": "node index.mjs", "test": "node --test" },
+  "dependencies": { "viem": "^2.38.5" }
+}
