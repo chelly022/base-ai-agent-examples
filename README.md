@@ -25,5 +25,6 @@ Open-source AI agent examples and templates for developers building on Base.
 - [Base ERC-20 transfer activity inspector](examples/base-erc20-transfer-activity-inspector/README.md) — summarize a wallet's incoming, outgoing, and net ERC-20 transfers over a selected Base block range.
 - [Base Multicall read inspector](examples/base-multicall-read-inspector/README.md) — batch up to 100 read-only contract calls on Base at the latest or a selected historical block.
 - [Base EIP-712 typed-data inspector](examples/base-eip712-typed-data-inspector/README.md) — validate Base chain-bound structured data and calculate its EIP-712 digest offline.
+- [Base EIP-1271 signature checker](examples/base-eip1271-signature-checker/README.md) — query a smart contract wallet's signature validation result on Base with RPC chain verification.
 
 All examples are read-only and document their setup and security limitations.
