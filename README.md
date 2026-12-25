@@ -6,6 +6,7 @@ Open-source AI agent examples and templates for developers building on Base.
 
 - [Base address checksum validator](examples/base-address-checksum-validator/README.md) — validate and normalize EVM addresses to EIP-55 checksum form offline.
 - [Base ERC-20 calldata builder](examples/base-erc20-calldata-builder/README.md) — encode standard transfer, approve, and transferFrom calls offline using token base units.
+- [Base ERC-20 permit typed-data builder](examples/base-erc20-permit-data-builder/README.md) — build and hash EIP-2612 permit data for Base Mainnet or Sepolia offline before signing.
 - [Base network health check](examples/base-network-health-check/README.md) — inspect the latest block and verify the RPC chain ID.
 - [Base event log monitor](examples/base-event-log-monitor/README.md) — query contract logs over a selected block range.
 - [Base event log decoder](examples/base-event-log-decoder/README.md) — decode raw Base/EVM event logs into readable arguments using a supplied ABI.
