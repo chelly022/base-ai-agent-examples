@@ -1,0 +1,13 @@
+{
+  "name": "base-erc20-batch-call-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "plan": "node index.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "viem": "^2.38.5"
+  }
+}
