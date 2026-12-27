@@ -4,6 +4,8 @@ Open-source AI agent examples and templates for developers building on Base.
 
 ## Examples
 
+- [Base RPC endpoint comparator](examples/base-rpc-endpoint-comparator/README.md) — compare multiple Base RPC endpoints for chain ID, latest block agreement, and response latency.
+
 - [Base address checksum validator](examples/base-address-checksum-validator/README.md) — validate and normalize EVM addresses to EIP-55 checksum form offline.
 - [Base ERC-20 calldata builder](examples/base-erc20-calldata-builder/README.md) — encode standard transfer, approve, and transferFrom calls offline using token base units.
 - [Base ERC-20 permit typed-data builder](examples/base-erc20-permit-data-builder/README.md) — build and hash EIP-2612 permit data for Base Mainnet or Sepolia offline before signing.
