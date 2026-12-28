@@ -4,6 +4,8 @@ Open-source AI agent examples and templates for developers building on Base.
 
 ## Examples
 
+- [Base transaction bundle reviewer](examples/base-tx-bundle-reviewer/README.md) — structurally review unsigned transaction JSON, chain IDs, fee fields, and total native value before signing.
+
 - [Base RPC endpoint comparator](examples/base-rpc-endpoint-comparator/README.md) — compare multiple Base RPC endpoints for chain ID, latest block agreement, and response latency.
 
 - [Base address checksum validator](examples/base-address-checksum-validator/README.md) — validate and normalize EVM addresses to EIP-55 checksum form offline.
