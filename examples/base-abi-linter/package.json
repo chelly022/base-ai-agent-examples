@@ -1,0 +1,10 @@
+{
+  "name": "base-abi-linter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "node index.mjs",
+    "test": "node --test"
+  }
+}

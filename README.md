@@ -4,6 +4,8 @@ Open-source AI agent examples and templates for developers building on Base.
 
 ## Examples
 
+- [Base JSON ABI linter](examples/base-abi-linter/README.md) — check ABI structure, function mutability, tuple definitions, duplicate signatures, and review warnings offline.
+
 - [Base transaction bundle reviewer](examples/base-tx-bundle-reviewer/README.md) — structurally review unsigned transaction JSON, chain IDs, fee fields, and total native value before signing.
 
 - [Base RPC endpoint comparator](examples/base-rpc-endpoint-comparator/README.md) — compare multiple Base RPC endpoints for chain ID, latest block agreement, and response latency.
