@@ -4,6 +4,8 @@ Open-source AI agent examples and templates for developers building on Base.
 
 ## Examples
 
+- [Base ERC-20 decimal and supply auditor](examples/base-erc20-decimal-audit/README.md) — validate metadata snapshots and format raw token quantities with precision-safe integer math offline.
+
 - [Base JSON ABI linter](examples/base-abi-linter/README.md) — check ABI structure, function mutability, tuple definitions, duplicate signatures, and review warnings offline.
 
 - [Base transaction bundle reviewer](examples/base-tx-bundle-reviewer/README.md) — structurally review unsigned transaction JSON, chain IDs, fee fields, and total native value before signing.
