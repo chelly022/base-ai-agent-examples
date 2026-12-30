@@ -1,0 +1,7 @@
+{
+  "name": "base-erc20-decimal-audit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "audit": "node index.mjs" }
+}
