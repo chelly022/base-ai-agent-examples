@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {reviewApproval,MAX_UINT256} from "./review.mjs";
+const token="0x1111111111111111111111111111111111111111";
+const spender="0x2222222222222222222222222222222222222222";
+const encode=(n)=>"0x095ea7b3"+spender.slice(2).padStart(64,"0")+BigInt(n).toString(16).padStart(64,"0");
+test("flags maximum allowance",()=>{const r=reviewApproval({token,chainId:8453,calldata:encode(MAX_UINT256)});assert.equal(r.unlimited,true);assert.equal(r.spender,spender);assert.equal(r.findings[0].level,"critical");});
+test("recognizes zero allowance",()=>{const r=reviewApproval({token,chainId:8453,calldata:encode(0)});assert.equal(r.rawAllowance,"0");assert.match(r.findings[0].message,/zero/);});
+test("rejects wrong selector",()=>{const r=reviewApproval({token,chainId:8453,calldata:"0x12345678"+encode(1).slice(10)});assert.equal(r.valid,false);});
+test("rejects malformed address and calldata",()=>{assert.equal(reviewApproval({token:"bad",chainId:1,calldata:"0x"}).valid,false);});
