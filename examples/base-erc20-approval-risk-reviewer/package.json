@@ -1,0 +1,1 @@
+{"name":"base-erc20-approval-risk-reviewer","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test","review":"node review.mjs"}}
