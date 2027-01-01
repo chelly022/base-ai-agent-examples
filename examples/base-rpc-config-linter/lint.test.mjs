@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { lintBaseConfig } from "./lint.mjs";
+const good = { network:"base-mainnet", chainId:8453, rpcUrl:"https://mainnet.base.org", transactionSubmissionUrl:"https://mainnet-sequencer.base.org", explorerUrl:"https://basescan.org" };
+test("accepts matching Base Mainnet configuration",()=>{const r=lintBaseConfig(good);assert.equal(r.valid,true);assert.equal(r.expectedChainId,8453);});
+test("detects chain ID mismatch",()=>{const r=lintBaseConfig({...good,chainId:84532});assert.ok(r.findings.some(x=>x.code==="CHAIN_ID_MISMATCH"));});
+test("rejects sequencer endpoint as read RPC",()=>{const r=lintBaseConfig({...good,rpcUrl:"https://mainnet-sequencer.base.org"});assert.ok(r.findings.some(x=>x.code==="SEQUENCER_USED_FOR_READS"));});
+test("warns about unsupported namespaces on public RPC",()=>{const r=lintBaseConfig({...good,requiredRpcNamespaces:["debug","eth"]});assert.ok(r.findings.some(x=>x.code==="PUBLIC_RPC_NAMESPACE_UNAVAILABLE"));});
+test("detects Base Sepolia explorer mismatch",()=>{const r=lintBaseConfig({network:"base-sepolia",chainId:84532,rpcUrl:"https://sepolia.base.org",explorerUrl:"https://basescan.org"});assert.ok(r.findings.some(x=>x.code==="EXPLORER_NETWORK_MISMATCH"));});
+test("requires HTTPS RPC URL",()=>{const r=lintBaseConfig({...good,rpcUrl:"http://mainnet.base.org"});assert.ok(r.findings.some(x=>x.code==="INVALID_RPC_URL"));});
