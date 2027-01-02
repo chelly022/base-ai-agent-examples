@@ -4,6 +4,7 @@ Open-source AI agent examples and templates for developers building on Base.
 
 ## Examples
 
+- [Base B20 creation config validator](examples/base-b20-create-config-validator/README.md) — validate Asset and Stablecoin creation manifests, including decimals, currency, admin, salt, and init-call hex, offline.
 - [Base RPC configuration linter](examples/base-rpc-config-linter/README.md) — check Base chain IDs, RPC vs sequencer endpoints, explorer hosts, and public RPC namespace assumptions.
 
 - [Base ERC-20 approval risk reviewer](examples/base-erc20-approval-risk-reviewer/README.md) — inspect unsigned approve calldata offline and flag unlimited allowances before signing.
